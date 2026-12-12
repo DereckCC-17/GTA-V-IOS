@@ -1,0 +1,328 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GTA V IOS | Dark</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080b10;
+    color: white;
+    overflow-x: hidden;
+}
+
+header {
+    width: 100%;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(0,0,0,0.85);
+    border-bottom: 1px solid #252525;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 900;
+    color: #00e676;
+    letter-spacing: 2px;
+}
+
+header span {
+    color: #aaa;
+    font-size: 14px;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 50px 20px;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.9)),
+    url("https://images.unsplash.com/photo-1519608487953-e999c86e7455");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 850px;
+    animation: aparecer 1.2s ease;
+}
+
+.tag {
+    display: inline-block;
+    color: #00e676;
+    border: 1px solid #00e676;
+    padding: 9px 20px;
+    border-radius: 30px;
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: clamp(48px, 10vw, 95px);
+    font-weight: 1000;
+    line-height: 1;
+    text-shadow: 0 5px 25px black;
+}
+
+h1 span {
+    color: #00e676;
+}
+
+.hero p {
+    margin-top: 25px;
+    font-size: 18px;
+    color: #ddd;
+    line-height: 1.7;
+}
+
+.owner {
+    margin-top: 15px;
+    font-size: 16px;
+    color: #aaa;
+}
+
+.owner strong {
+    color: #00e676;
+}
+
+.discord-btn {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 17px 38px;
+    background: #5865F2;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 17px;
+    border-radius: 10px;
+    transition: 0.3s;
+    box-shadow: 0 0 25px rgba(88,101,242,0.3);
+}
+
+.discord-btn:hover {
+    transform: translateY(-5px) scale(1.04);
+    background: #4752c4;
+    box-shadow: 0 0 35px rgba(88,101,242,0.6);
+}
+
+section {
+    padding: 75px 8%;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.section-title span {
+    color: #00e676;
+}
+
+.subtitle {
+    color: #999;
+    margin-bottom: 40px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #111820;
+    border: 1px solid #242c35;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #00e676;
+}
+
+.card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.card h3 {
+    padding: 20px 15px 10px;
+    color: #00e676;
+}
+
+.card p {
+    padding: 0 15px 22px;
+    color: #aaa;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.join {
+    background: linear-gradient(135deg, #101b19, #080b10);
+    padding: 80px 20px;
+}
+
+.join h2 {
+    font-size: clamp(28px, 5vw, 45px);
+    margin-bottom: 15px;
+}
+
+.join p {
+    color: #aaa;
+}
+
+footer {
+    padding: 25px;
+    background: #050709;
+    color: #777;
+    text-align: center;
+    font-size: 13px;
+    border-top: 1px solid #222;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media(max-width: 600px) {
+    header {
+        padding: 18px 5%;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    header span {
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 75vh;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    section {
+        padding: 55px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">GTA V IOS</div>
+    <span>Servidor oficial</span>
+</header>
+
+<div class="hero">
+    <div class="hero-content">
+
+        <div class="tag">BIENVENIDO A NUESTRA COMUNIDAD</div>
+
+        <h1>GTA V <span>IOS</span></h1>
+
+        <p>
+            Vive la experiencia de GTA V con nuestra comunidad.
+            Conoce nuevos jugadores, comparte y disfruta.
+        </p>
+
+        <div class="owner">
+            Dueño del servidor: <strong>Dark</strong>
+        </div>
+
+        <a class="discord-btn"
+           href="https://discord.gg/SjTSPJBqD"
+           target="_blank"
+           rel="noopener noreferrer">
+           💬 ENTRAR AL DISCORD
+        </a>
+
+    </div>
+</div>
+
+<section>
+    <h2 class="section-title">BIENVENIDO A <span>GTA V IOS</span></h2>
+
+    <p class="subtitle">
+        Una comunidad creada para los amantes de GTA V.
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455"
+                 alt="Paisaje nocturno">
+            <h3>🌆 Comunidad</h3>
+            <p>Conoce jugadores y comparte tu pasión por GTA V.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420"
+                 alt="Gaming">
+            <h3>🎮 Gaming</h3>
+            <p>Comparte experiencias, juegos y momentos épicos.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8"
+                 alt="Setup gamer">
+            <h3>🔥 Diversión</h3>
+            <p>Disfruta de un espacio para jugadores y amigos.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="join">
+    <h2>¿ESTÁS LISTO PARA UNIRTE?</h2>
+    <p>La comunidad GTA V IOS te está esperando.</p>
+
+    <a class="discord-btn"
+       href="https://discord.gg/SjTSPJBqD"
+       target="_blank"
+       rel="noopener noreferrer">
+       🚀 UNIRME AHORA
+    </a>
+</section>
+
+<footer>
+    © 2026 GTA V IOS | Servidor creado por Dark
+    <br><br>
+    Todos los derechos reservados.
+</footer>
+
+</body>
+</html>
